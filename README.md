@@ -196,7 +196,9 @@ mvn clean install
 # News and noteworthy
 
 v1.1.1 - work in progress
-* Updated to ph-commons 12.7.1, imported via `ph-commons-bom` instead of `ph-commons-parent-pom`
+* Requires at least ph-commons 12.9.2
+* Updated to ph-commons 12.9.2, imported via `ph-commons-bom` instead of `ph-commons-parent-pom`
+* Added the new class `CEn16931BasicsVersion` with the constants `BUILD_VERSION` and `BUILD_TIMESTAMP`, read from the build-time generated `en16931-basics-version.properties`
 
 v1.1.0 - 2026-11-11
 * The code list enums no longer implement `IHasDisplayName` - `getDisplayName ()` was removed.

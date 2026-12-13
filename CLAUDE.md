@@ -15,6 +15,8 @@ Explicitly out of scope: conversion or purification logic, anything typed to a J
 (`copyID`, `copyAmount`, the `parseDate` overloads - they take CII-release-specific types and cannot
 be shared) and CLI code.
 
+The library version is available at runtime via `com.helger.en16931.basics.CEn16931BasicsVersion.BUILD_VERSION` (and `BUILD_TIMESTAMP`), read via ph-commons `BuildVersionInfo` (12.9.2+) from `src/main/resources/en16931-basics-version.properties`. That file is filtered by Maven (`${project.version}`, `${maven.build.timestamp}`); `pom.xml` filters all `*.properties` resources of that module, so do not add `.properties` files there containing `${...}` that must stay literal.
+
 ## Build & Test Commands
 
 ```bash
